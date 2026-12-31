@@ -1,0 +1,81 @@
+* {
+    border: none;
+    font-family: "Noto Sans";
+    font-size: 16px;
+
+    /* Obiligatory*/
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+tooltip {
+    background: rgba(43, 48, 59, 0.5);
+    border: 1px solid rgba(100, 114, 125, 0.5);
+}
+
+tooltip label {
+    color: white;
+}
+
+#workspaces {
+    transition: all 850ms ease-in-out;
+}
+
+#workspaces button {
+    transition: all 200ms ease-in-out;
+    padding: 0 5px;
+    margin: 0 2px;
+    background: alpha(black, 0.8);
+    color: white;
+    border: 1px solid #434343;
+    border-radius: 100px;
+}
+
+#workspaces button.active {
+    min-width: 50px;
+    background-color: #ffffff;
+    color: black;
+    border-radius: 100px;
+    border: 0px;
+}
+
+#clock {
+    font-weight: 800;
+    font-family: "Impact", "Haettenschweiler", "Arial Narrow Bold", "sans-serif";
+    font-size: 18;
+    color: #121212;
+}
+
+#battery,
+#pulseaudio {
+    background-color: alpha(#121212, 0.8);
+    border: 1px solid #434343;
+    color: #e9eaed;
+    padding: 0 5px;
+    margin: 0 5px;
+    border-radius: 6px;
+}
+
+#network {
+    background-color: alpha(#121212, 0.8);
+    border: 1px solid #434343;
+    color: #e9eaed;
+    padding: 0 5px;
+    margin: 0 5px;
+    border-radius: 6px;
+    padding-right: 13px;
+}
+
+window#waybar {
+    min-height: 3px;
+    transition: min-height 0.3s ease;
+}
+
+window#waybar:hover {
+    min-height: 35px;
+}
